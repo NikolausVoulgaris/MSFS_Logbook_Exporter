@@ -1,0 +1,101 @@
+﻿timest_utc;sim_time;flight_mode;plane_type;plane_model;dep_code;dep_name;dep_place;dep_countr;dep_lat;dep_lon;dep_alt;dest_code;dest_name;dest_place;dest_countr;dest_lat;dest_lon;dest_alt;flight_idx
+31.07.2025 13:37;31.07.2025 11:03;asobo-freeflights;PROPELLER;da62;LOAN;Wiener Neustadt East Airport;Wiener Neustadt;AT;47.8433;16.260099;896.0;LOWG;Graz Airport;Feldkirchen bei Graz;AT;46.9911;15.4396;1115.0;563
+01.08.2025 14:22;01.08.2025 14:22;asobo-freeflights;PROPELLER;da62;LOWG;Graz Airport;Feldkirchen bei Graz;AT;46.9911;15.4396;1115.0;LIPQ;Trieste Airport;Ronchi dei Legionari/Trieste;IT;45.827499;13.4722;39.0;564
+02.08.2025 17:50;01.08.2025 12:22;asobo-freeflights;PROPELLER;da62;LIPQ;Trieste Airport;Ronchi dei Legionari/Trieste;IT;45.827499;13.4722;39.0;LIDG;Lugo Francesco Baracca Airfield;Lugo;IT;44.397476;11.854777;62.0;565
+04.08.2025 07:56;04.08.2025 07:56;asobo-freeflights;PROPELLER;da62;LIDG;Lugo Francesco Baracca Airfield;Lugo;IT;44.397476;11.854777;62.0;LIPY;Marche Airport;Falconara Marittima (AN);IT;43.616299;13.3623;49.0;566
+04.08.2025 14:01;04.08.2025 14:01;asobo-freeflights;PROPELLER;da62;LIPY;Marche Airport;Falconara Marittima (AN);IT;43.616299;13.3623;49.0;LDZD;Zadar Airport;Zadar;HR;44.096986;15.353565;289.0;567
+04.08.2025 14:44;04.08.2025 13:04;asobo-freeflights;PROPELLER;da62;LDZD;Zadar Airport;Zadar;HR;44.096986;15.353565;289.0;LDDU;Dubrovnik RuÄ‘er BoÅ¡koviÄ‡ Airport;Dubrovnik;HR;42.562247;18.265543;527.0;568
+06.08.2025 12:35;06.08.2025 12:35;asobo-freeflights;PROPELLER;da62;LDDU;Dubrovnik RuÄ‘er BoÅ¡koviÄ‡ Airport;Dubrovnik;HR;42.562247;18.265543;527.0;BKPR;PriÅ¡tina Adem Jashari International Airport;Prishtina;XK;42.5728;21.035801;1789.0;569
+06.08.2025 13:40;06.08.2025 13:40;asobo-freeflights;PROPELLER;da62;BKPR;PriÅ¡tina Adem Jashari International Airport;Prishtina;XK;42.5728;21.035801;1789.0;LATI;Tirana International Airport Mother Teresa;Rinas;AL;41.4147;19.7206;126.0;570
+07.08.2025 08:52;07.08.2025 08:52;asobo-freeflights;PROPELLER;da62;LATI;Tirana International Airport Mother Teresa;Rinas;AL;41.4147;19.7206;126.0;LGKR;Corfu Ioannis Kapodistrias International Airport;Kerkyra (Corfu);GR;39.60145;19.912179;6.0;571
+07.08.2025 10:00;07.08.2025 10:00;asobo-freeflights;PROPELLER;da62;LGKR;Corfu Ioannis Kapodistrias International Airport;Kerkyra (Corfu);GR;39.60145;19.912179;6.0;LGTS;Thessaloniki Macedonia International Airport;Thessaloniki;GR;40.51928;22.970009;22.0;572
+07.08.2025 11:43;07.08.2025 11:43;asobo-freeflights;PROPELLER;da62;LGTS;Thessaloniki Macedonia International Airport;Thessaloniki;GR;40.51928;22.970009;22.0;LGLR;Larissa Air Base;Larissa;GR;39.650253;22.4655;241.0;573
+08.08.2025 12:01;08.08.2025 12:01;asobo-freeflights;PROPELLER;da62;LGLR;Larissa Air Base;Larissa;GR;39.650253;22.4655;241.0;LGAV;Athens Eleftherios Venizelos International Airport;Spata-Artemida;GR;37.936401;23.9445;308.0;574
+09.08.2025 08:08;09.08.2025 08:01;asobo-freeflights;PROPELLER;da62;LGAV;Athens Eleftherios Venizelos International Airport;Spata-Artemida;GR;37.936401;23.9445;308.0;LGIR;Heraklion International Nikos Kazantzakis Airport;Heraklion;GR;35.339699;25.1803;115.0;575
+09.08.2025 11:57;09.08.2025 11:57;asobo-freeflights;PROPELLER;da62;LGIR;Heraklion International Nikos Kazantzakis Airport;Heraklion;GR;35.339699;25.1803;115.0;LGRP;"Rhodes International Airport ""Diagoras""";Rhodes;GR;36.405399;28.086201;17.0;576
+10.08.2025 11:52;10.08.2025 11:52;asobo-freeflights;PROPELLER;da62;LGRP;"Rhodes International Airport ""Diagoras""";Rhodes;GR;36.405399;28.086201;17.0;LTAI;Antalya International Airport;Antalya;TR;36.898701;30.800501;177.0;578
+11.08.2025 09:43;11.08.2025 09:43;asobo-freeflights;PROPELLER;da62;LTAI;Antalya International Airport;Antalya;TR;36.898701;30.800501;177.0;LCPH;Paphos International Airport;Paphos;CY;34.717999;32.485699;41.0;579
+12.08.2025 11:15;12.08.2025 11:15;asobo-freeflights;PROPELLER;da62;LCPH;Paphos International Airport;Paphos;CY;34.717999;32.485699;41.0;CX00;UNK;UNK;UNK;;;;581
+12.08.2025 12:26;12.08.2025 12:26;asobo-freeflights;PROPELLER;da62;CX00;UNK;UNK;UNK;;;;OSAP;Aleppo International Airport;Aleppo;SY;36.181262;37.226869;1276.0;582
+30.09.2025 05:51;30.09.2025 05:51;asobo-freeflights;PROPELLER;da62;OSAP;Aleppo International Airport;Aleppo;SY;36.181262;37.226869;1276.0;OS58;Hamah Air Base;;SY;35.11819839477539;36.71120071411133;1014.0;600
+30.09.2025 06:41;30.09.2025 06:41;asobo-freeflights;PROPELLER;da62;OSAP;Aleppo International Airport;Aleppo;SY;36.181262;37.226869;1276.0;OS58;Hamah Air Base;;SY;35.11819839477539;36.71120071411133;1014.0;602
+29.10.2025 13:15;29.10.2025 13:15;asobo-freeflights;PROPELLER;da62;OS58;Hamah Air Base;;SY;35.11819839477539;36.71120071411133;1014.0;OLBA;Beirut Rafic Hariri International Airport;Beirut;LB;33.819833;35.487443;87.0;604
+24.12.2025 13:29;24.12.2025 13:01;asobo-freeflights;PROPELLER;da62;OLBA;Beirut Rafic Hariri International Airport;Beirut;LB;33.819833;35.487443;87.0;LLSD;UNK;UNK;UNK;;;;613
+25.12.2025 11:02;25.12.2025 11:02;asobo-freeflights;PROPELLER;da62;LLSD;UNK;UNK;UNK;;;;LLEY;Ein Yahav Airfield;Sapir;IL;30.621700286865234;35.20330047607422;-164.0;615
+25.12.2025 12:09;25.12.2025 12:09;asobo-freeflights;PROPELLER;da62;LLEY;Ein Yahav Airfield;Sapir;IL;30.621700286865234;35.20330047607422;-164.0;LLET;UNK;UNK;UNK;;;;616
+26.12.2025 12:33;26.12.2025 12:33;asobo-freeflights;PROPELLER;da62;LLET;UNK;UNK;UNK;;;;HEPS;Port Said International Airport;Port Said;EG;31.279285;32.240582;10.0;618
+27.12.2025 09:46;27.12.2025 09:46;asobo-freeflights;PROPELLER;da62;HEPS;Port Said International Airport;Port Said;EG;31.279285;32.240582;10.0;HEAX;UNK;UNK;UNK;;;;620
+27.12.2025 12:39;27.12.2025 12:39;asobo-freeflights;PROPELLER;da62;HEAX;UNK;UNK;UNK;;;;HECA;Cairo International Airport;Cairo;EG;30.111534;31.396694;322.0;621
+28.12.2025 13:49;28.12.2025 13:49;asobo-freeflights;PROPELLER;da62;HECA;Cairo International Airport;Cairo;EG;30.111534;31.396694;322.0;HEAT;Asyut International Airport;Asyut;EG;27.045962;31.01276;748.0;623
+29.12.2025 08:20;29.12.2025 08:20;asobo-freeflights;PROPELLER;da62;HEAT;Asyut International Airport;Asyut;EG;27.045962;31.01276;748.0;HESH;Sharm El Sheikh International Airport;Sharm El Sheikh;EG;27.977272;34.394717;191.0;626
+29.12.2025 12:00;29.12.2025 12:00;asobo-freeflights;PROPELLER;da62;HESH;Sharm El Sheikh International Airport;Sharm El Sheikh;EG;27.977272;34.394717;191.0;HELX;Luxor International Airport;Luxor;EG;25.671018;32.706446;276.0;628
+30.12.2025 08:49;30.12.2025 08:49;asobo-freeflights;PROPELLER;da62;HELX;Luxor International Airport;Luxor;EG;25.671018;32.706446;276.0;HESN;Aswan International Airport;Aswan;EG;23.961075;32.820382;650.0;630
+16.01.2026 13:43;16.01.2026 13:43;asobo-freeflights;PROPELLER;da62;HESN;Aswan International Airport;Aswan;EG;23.961075;32.820382;650.0;HEBR;UNK;UNK;UNK;;;;631
+17.01.2026 12:49;17.01.2026 12:49;asobo-freeflights;PROPELLER;da62;HEBR;UNK;UNK;UNK;;;;OEJN;King Abdulaziz International Airport;Jeddah;SA;21.680241;39.157436;48.0;632
+18.01.2026 12:37;18.01.2026 12:37;asobo-freeflights;PROPELLER;da62;OEJN;King Abdulaziz International Airport;Jeddah;SA;21.680241;39.157436;48.0;OEBA;King Saud Bin Abdulaziz (Al Baha) Airport;Al-Baha;SA;20.298506;41.636153;5486.0;633
+19.01.2026 12:38;19.01.2026 12:38;asobo-freeflights;PROPELLER;da62;OEBA;King Saud Bin Abdulaziz (Al Baha) Airport;Al-Baha;SA;20.298506;41.636153;5486.0;OEKM;King Khalid Air Base;Khamis Mushait;SA;18.2973;42.803501;6778.0;634
+20.01.2026 12:59;20.01.2026 12:59;asobo-freeflights;PROPELLER;da62;OEKM;King Khalid Air Base;Khamis Mushait;SA;18.2973;42.803501;6778.0;OYSN;Sanaa International Airport;Sanaa;YE;15.4763;44.2197;7216.0;635
+22.01.2026 12:22;22.01.2026 12:22;asobo-freeflights;PROPELLER;da62;OYSN;Sanaa International Airport;Sanaa;YE;15.4763;44.2197;7216.0;OYAA;Aden International Airport;Aden;YE;12.829564;45.029976;7.0;638
+23.01.2026 12:41;23.01.2026 12:41;asobo-freeflights;PROPELLER;da62;OYAA;Aden International Airport;Aden;YE;12.829564;45.029976;7.0;HDAM;Djibouti-Ambouli Airport;Djibouti City;DJ;Nov.73;43.1595;49.0;639
+01.02.2026 09:24;01.02.2026 12:04;asobo-freeflights;PROPELLER;da62;OYSN;Sanaa International Airport;Sanaa;YE;15.4763;44.2197;7216.0;OYAA;Aden International Airport;Aden;YE;12.829564;45.029976;7.0;646
+09.02.2026 15:23;09.02.2026 12:46;asobo-freeflights;PROPELLER;da62;OYSN;Sanaa International Airport;Sanaa;YE;15.4763;44.2197;7216.0;OYAA;Aden International Airport;Aden;YE;12.829564;45.029976;7.0;649
+10.02.2026 13:25;10.02.2026 13:25;asobo-freeflights;PROPELLER;da62;HDAM;Djibouti-Ambouli Airport;Djibouti City;DJ;Nov.73;43.1595;49.0;HDDK;Dikhil Airport;Dikhil;DJ;11.097958;42.350556;1520.0;656
+10.02.2026 14:06;10.02.2026 14:06;asobo-freeflights;PROPELLER;da62;HDDK;Dikhil Airport;Dikhil;DJ;11.097958;42.350556;1520.0;HADC;Kombolcha Airport;Dessie;ET;11.10975;39.725911;6120.0;657
+11.02.2026 09:19;11.02.2026 09:19;asobo-freeflights;PROPELLER;da62;HADC;Kombolcha Airport;Dessie;ET;11.10975;39.725911;6120.0;HALL;Lalibela Airport;Girany Amba;ET;11.975225;38.980198;6506.0;662
+11.02.2026 10:02;11.02.2026 10:02;asobo-freeflights;PROPELLER;da62;HALL;Lalibela Airport;Girany Amba;ET;11.975225;38.980198;6506.0;HABD;Bahir Dar Airport;Bahir Dar;ET;Nov.81;37.321602;5978.0;663
+11.02.2026 13:54;11.02.2026 13:54;asobo-freeflights;PROPELLER;da62;HABD;Bahir Dar Airport;Bahir Dar;ET;Nov.81;37.321602;5978.0;HAAB;Addis Ababa Bole International Airport;Addis Ababa;ET;8.97789;38.799301;7630.0;664
+12.02.2026 13:54;12.02.2026 13:54;asobo-freeflights;PROPELLER;da62;HAAB;Addis Ababa Bole International Airport;Addis Ababa;ET;8.97789;38.799301;7630.0;HAJM;Jimma Airport;Jimma;ET;7.66609001159668;36.81660079956055;5500.0;667
+13.02.2026 14:03;13.02.2026 14:03;asobo-freeflights;PROPELLER;da62;HAJM;Jimma Airport;Jimma;ET;7.66609001159668;36.81660079956055;5500.0;HASO;Asosa Airport;Asosa;ET;10.018500328063965;34.586299896240234;5100.0;670
+14.02.2026 14:13;14.02.2026 14:13;asobo-freeflights;PROPELLER;da62;HASO;Asosa Airport;Asosa;ET;10.018500328063965;34.586299896240234;5100.0;HAHI;UNK;UNK;UNK;;;;671
+15.02.2026 14:22;15.02.2026 14:22;asobo-freeflights;PROPELLER;da62;HAHI;UNK;UNK;UNK;;;;HAMT;Mizan Teferi Airport;Mizan Teferi;ET;Jun.71;35.5547;4396.0;676
+16.02.2026 12:26;16.02.2026 12:26;asobo-freeflights;PROPELLER;da62;HAMT;Mizan Teferi Airport;Mizan Teferi;ET;Jun.71;35.5547;4396.0;HALF;UNK;UNK;UNK;;;;679
+17.02.2026 13:24;17.02.2026 13:24;asobo-freeflights;PROPELLER;da62;HALF;UNK;UNK;UNK;;;;HKLO;Lodwar Airport;Lodwar;KE;3.12197;35.6087;1715.0;682
+18.02.2026 12:02;18.02.2026 12:02;asobo-freeflights;PROPELLER;da62;HKLO;Lodwar Airport;Lodwar;KE;3.12197;35.6087;1715.0;HKED;UNK;UNK;UNK;;;;684
+18.02.2026 13:21;18.02.2026 13:21;asobo-freeflights;PROPELLER;da62;HKED;UNK;UNK;UNK;;;;HKKI;Kisumu International Airport;Kisumu;KE;-0.086139;34.728901;3734.0;685
+19.02.2026 13:36;19.02.2026 14:32;asobo-freeflights;PROPELLER;da62;HKKI;Kisumu International Airport;Kisumu;KE;-0.086139;34.728901;3734.0;HUEN;Entebbe International Airport;Entebbe;UG;0.042386;32.443501;3782.0;687
+20.02.2026 14:03;20.02.2026 14:03;asobo-freeflights;PROPELLER;da62;HUEN;Entebbe International Airport;Entebbe;UG;0.042386;32.443501;3782.0;HUMI;Masindi Airport;Masindi;UG;1.75806;31.7367;3850.0;691
+21.02.2026 13:53;21.02.2026 13:53;asobo-freeflights;PROPELLER;da62;HUMI;Masindi Airport;Masindi;UG;1.75806;31.7367;3850.0;HUFP;Fort Portal Airport;Fort Portal;UG;0.7063;30.2493;5255.0;695
+22.02.2026 09:47;22.02.2026 09:47;asobo-freeflights;PROPELLER;da62;HUFP;Fort Portal Airport;Fort Portal;UG;0.7063;30.2493;5255.0;FZMB;Rughenda Airfield;Butembo;CD;0.117142;29.312992;5757.0;696
+22.02.2026 10:26;22.02.2026 10:26;asobo-freeflights;PROPELLER;da62;FZMB;Rughenda Airfield;Butembo;CD;0.117142;29.312992;5757.0;HUKI;UNK;UNK;UNK;;;;697
+22.02.2026 13:09;22.02.2026 13:09;asobo-freeflights;PROPELLER;da62;HUKI;UNK;UNK;UNK;;;;HRYR;Kigali International Airport;Kigali;RW;-1.96863;30.1395;4859.0;698
+23.02.2026 12:43;23.02.2026 12:43;asobo-freeflights;PROPELLER;da62;HRYR;Kigali International Airport;Kigali;RW;-1.96863;30.1395;4859.0;HBBA;Bujumbura Melchior Ndadaye International Airport;Bujumbura;BI;-3.32402;29.318501;2582.0;702
+23.02.2026 12:49;23.02.2026 12:49;asobo-freeflights;PROPELLER;da62;HRYR;Kigali International Airport;Kigali;RW;-1.96863;30.1395;4859.0;HBBA;Bujumbura Melchior Ndadaye International Airport;Bujumbura;BI;-3.32402;29.318501;2582.0;703
+24.02.2026 10:25;24.02.2026 10:25;asobo-freeflights;PROPELLER;da62;HBBA;Bujumbura Melchior Ndadaye International Airport;Bujumbura;BI;-3.32402;29.318501;2582.0;HTKA;Kigoma Airport;Kigoma;TZ;-4.8862;29.6709;2700.0;705
+24.02.2026 13:07;24.02.2026 13:07;asobo-freeflights;PROPELLER;da62;HTKA;Kigoma Airport;Kigoma;TZ;-4.8862;29.6709;2700.0;HTTB;Tabora Airport;Tabora;TZ;-5.07639;32.833302;3868.0;706
+24.02.2026 14:21;24.02.2026 14:21;asobo-freeflights;PROPELLER;da62;HTTB;Tabora Airport;Tabora;TZ;-5.07639;32.833302;3868.0;HTIH;UNK;UNK;UNK;;;;707
+27.02.2026 14:52;27.02.2026 14:52;asobo-freeflights;PROPELLER;da62;HTIH;UNK;UNK;UNK;;;;HTBT;UNK;UNK;UNK;;;;713
+05.03.2026 14:50;05.03.2026 14:50;asobo-freeflights;PROPELLER;da62;HTBT;UNK;UNK;UNK;;;;HKTM;UNK;UNK;UNK;;;;719
+06.03.2026 14:28;06.03.2026 14:28;asobo-freeflights;PROPELLER;da62;HKTM;UNK;UNK;UNK;;;;HTMS;Moshi Airport;Moshi;TZ;-3.36333;37.3269;2801.0;720
+07.03.2026 14:42;07.03.2026 14:42;asobo-freeflights;PROPELLER;da62;HTMS;Moshi Airport;Moshi;TZ;-3.36333;37.3269;2801.0;HKJK;Jomo Kenyatta International Airport;Nairobi;KE;-1.318886;36.928233;5330.0;722
+08.03.2026 14:31;08.03.2026 14:31;asobo-freeflights;PROPELLER;da62;HKJK;Jomo Kenyatta International Airport;Nairobi;KE;-1.318886;36.928233;5330.0;HKGA;Garissa Airport;Garissa;KE;-0.463508;39.6483;475.0;723
+09.03.2026 14:40;09.03.2026 14:17;asobo-freeflights;PROPELLER;da62;HKGA;Garissa Airport;Garissa;KE;-0.463508;39.6483;475.0;HKMO;Moi International Airport;Mombasa;KE;-4.03483;39.5942;200.0;724
+10.03.2026 14:35;10.03.2026 14:35;asobo-freeflights;PROPELLER;da62;HKMO;Moi International Airport;Mombasa;KE;-4.03483;39.5942;200.0;HTDA;Julius Nyerere International Airport;Dar es Salaam;TZ;-6.873499;39.207288;182.0;726
+11.03.2026 14:22;11.03.2026 14:22;asobo-freeflights;PROPELLER;da62;HTDA;Julius Nyerere International Airport;Dar es Salaam;TZ;-6.873499;39.207288;182.0;HTLI;Lindi Airport;Lindi;TZ;-9.851005;39.75911;100.0;728
+12.03.2026 14:20;12.03.2026 14:20;asobo-freeflights;PROPELLER;da62;HTLI;Lindi Airport;Lindi;TZ;-9.851005;39.75911;100.0;HTPW;UNK;UNK;UNK;;;;730
+13.03.2026 14:52;13.03.2026 14:52;asobo-freeflights;PROPELLER;da62;HTPW;UNK;UNK;UNK;;;;HTSO;Songea Airport;Songea;TZ;-10.683;35.583;3445.0;732
+14.03.2026 14:53;14.03.2026 14:53;asobo-freeflights;PROPELLER;da62;HTSO;Songea Airport;Songea;TZ;-10.683;35.583;3445.0;HTMB;Mbeya Airport;Mbeya;TZ;-8.919444;33.463889;5600.0;733
+15.03.2026 14:47;15.03.2026 14:47;asobo-freeflights;PROPELLER;da62;HTMB;Mbeya Airport;Mbeya;TZ;-8.919444;33.463889;5600.0;FWUU;Mzuzu Airport;Mzuzu;MW;-11.4447;34.011799;4115.0;735
+16.03.2026 14:44;16.03.2026 14:44;asobo-freeflights;PROPELLER;da62;FWUU;Mzuzu Airport;Mzuzu;MW;-11.4447;34.011799;4115.0;FWLE;Old Lilongwe Airport;Lilongwe;MW;-13.966;33.701801;3722.0;736
+17.03.2026 14:53;17.03.2026 14:53;asobo-freeflights;PROPELLER;da62;FWLE;Old Lilongwe Airport;Lilongwe;MW;-13.966;33.701801;3722.0;FLSR;UNK;UNK;UNK;;;;737
+18.03.2026 14:59;18.03.2026 14:59;asobo-freeflights;PROPELLER;da62;FLSR;UNK;UNK;UNK;;;;FLLC;Lusaka City Airport;Lusaka;ZM;-15.4138;28.3307;4200.0;738
+19.03.2026 14:55;19.03.2026 14:55;asobo-freeflights;PROPELLER;da62;FLLC;Lusaka City Airport;Lusaka;ZM;-15.4138;28.3307;4200.0;FLHN;UNK;UNK;UNK;;;;739
+20.03.2026 15:03;20.03.2026 15:03;asobo-freeflights;PROPELLER;da62;FLHN;UNK;UNK;UNK;;;;FBKR;Khwai River Lodge Airport;Khwai River Lodge;BW;-19.149477;23.787937;3000.0;740
+21.03.2026 09:39;21.03.2026 09:39;asobo-freeflights;PROPELLER;da62;FBKR;Khwai River Lodge Airport;Khwai River Lodge;BW;-19.149477;23.787937;3000.0;FBMN;Maun International Airport;Maun;BW;-19.970491;23.431409;3093.0;741
+21.03.2026 15:38;21.03.2026 15:38;asobo-freeflights;PROPELLER;da62;FBMN;Maun International Airport;Maun;BW;-19.970491;23.431409;3093.0;FBNT;Nata Airport;Nata;BW;-20.216101;26.158899;2690.0;742
+22.03.2026 15:28;22.03.2026 15:28;asobo-freeflights;PROPELLER;da62;FBNT;Nata Airport;Nata;BW;-20.216101;26.158899;2690.0;FVLP;UNK;UNK;UNK;;;;743
+23.03.2026 14:59;23.03.2026 14:59;asobo-freeflights;PROPELLER;da62;FVLP;UNK;UNK;UNK;;;;FVHA;Robert Gabriel Mugabe International Airport;Harare;ZW;-17.931801;31.0928;4887.0;744
+24.03.2026 14:43;24.03.2026 14:43;asobo-freeflights;PROPELLER;da62;FVHA;Robert Gabriel Mugabe International Airport;Harare;ZW;-17.931801;31.0928;4887.0;FQCH;Chimoio Airport;Chimoio;MZ;-19.15130043029785;33.42900085449219;2287.0;745
+25.03.2026 14:44;25.03.2026 14:44;asobo-freeflights;PROPELLER;da62;FQCH;Chimoio Airport;Chimoio;MZ;-19.15130043029785;33.42900085449219;2287.0;FQBR;Beira International Airport;Beira;MZ;-19.7964;34.9076;33.0;746
+26.03.2026 14:30;26.03.2026 14:30;asobo-freeflights;PROPELLER;da62;FQBR;Beira International Airport;Beira;MZ;-19.7964;34.9076;33.0;FQIN;Inhambane Airport;Inhambane;MZ;-23.8764;35.408501;30.0;747
+27.03.2026 14:40;27.03.2026 14:40;asobo-freeflights;PROPELLER;da62;FQIN;Inhambane Airport;Inhambane;MZ;-23.8764;35.408501;30.0;FQMA;Maputo Airport;Maputo;MZ;-25.920799;32.572601;145.0;748
+28.03.2026 15:00;28.03.2026 15:00;asobo-freeflights;PROPELLER;da62;FQMA;Maputo Airport;Maputo;MZ;-25.920799;32.572601;145.0;FDMS;Matsapha International Airport;Manzini;SZ;-26.528919;31.307577;2075.0;750
+29.03.2026 14:55;29.03.2026 14:55;asobo-freeflights;PROPELLER;da62;FDMS;Matsapha International Airport;Manzini;SZ;-26.528919;31.307577;2075.0;FAOR;O.R. Tambo International Airport;Johannesburg;ZA;-26.140081;28.246801;5558.0;751
+30.03.2026 13:53;30.03.2026 13:53;asobo-freeflights;PROPELLER;da62;FAOR;O.R. Tambo International Airport;Johannesburg;ZA;-26.140081;28.246801;5558.0;FBSK;Sir Seretse Khama International Airport;Gaborone;BW;-24.555201;25.9182;3299.0;752
+31.03.2026 13:47;31.03.2026 13:47;asobo-freeflights;PROPELLER;da62;FBSK;Sir Seretse Khama International Airport;Gaborone;BW;-24.555201;25.9182;3299.0;FALI;Lichtenburg Airport;Lichtenburg;ZA;-26.175699;26.184601;4875.0;753
+01.04.2026 13:17;01.04.2026 13:17;asobo-freeflights;PROPELLER;da62;FALI;Lichtenburg Airport;Lichtenburg;ZA;-26.175699;26.184601;4875.0;FXMM;Moshoeshoe I International Airport;Maseru(Mazenod);LS;-29.456277;27.554456;5348.0;755
+02.04.2026 13:16;02.04.2026 13:16;asobo-freeflights;PROPELLER;da62;FXMM;Moshoeshoe I International Airport;Maseru(Mazenod);LS;-29.456277;27.554456;5348.0;FALE;King Shaka International Airport;Durban;ZA;-29.6144444444;31.1197222222;295.0;756
+03.04.2026 13:32;03.04.2026 13:32;asobo-freeflights;PROPELLER;da62;FALE;King Shaka International Airport;Durban;ZA;-29.6144444444;31.1197222222;295.0;FAPJ;Port St Johns Airport;Port St Johns;ZA;-31.60612;29.52175;1227.0;757
+04.04.2026 13:47;04.04.2026 13:47;asobo-freeflights;PROPELLER;da62;FAPJ;Port St Johns Airport;Port St Johns;ZA;-31.60612;29.52175;1227.0;FAEL;King Phalo Airport;East London;ZA;-33.035599;27.825899;435.0;763
+05.04.2026 15:28;05.04.2026 15:28;asobo-freeflights;PROPELLER;da62;FAEL;King Phalo Airport;East London;ZA;-33.035599;27.825899;435.0;FAPE;Chief Dawid Stuurman International Airport;Gqeberha (Port Elizabeth);ZA;-33.989715;25.617353;226.0;764
+06.04.2026 13:37;06.04.2026 13:37;asobo-freeflights;PROPELLER;da62;FAPE;Chief Dawid Stuurman International Airport;Gqeberha (Port Elizabeth);ZA;-33.989715;25.617353;226.0;FAWO;Willowmore Airport;Willowmore;ZA;-33.263301849365234;23.4906005859375;2608.0;765
+07.04.2026 13:14;07.04.2026 13:14;asobo-freeflights;PROPELLER;da62;FAWO;Willowmore Airport;Willowmore;ZA;-33.263301849365234;23.4906005859375;2608.0;FAMO;Mossel Bay Airport;Mossel Bay;ZA;-34.158746;22.055676;531.0;768
